@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grading System</title>
+    <link rel="stylesheet" href="script.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Student Grading System</h1>
+
+        <form id="gradingForm">
+            <label for="studentName">Student Name:</label>
+            <input type="text" id="studentName" required>
+
+            <label for="marks1">Marks for Subject 1:</label>
+            <input type="number" id="marks1" min="0" max="100" required>
+
+            <label for="marks2">Marks for Subject 2:</label>
+            <input type="number" id="marks2" min="0" max="100" required>
+
+            <label for="marks3">Marks for Subject 3:</label>
+            <input type="number" id="marks3" min="0" max="100" required>
+
+            <label for="marks4">Marks for Subject 4:</label>
+            <input type="number" id="marks4" min="0" max="100" required>
+
+            <label for=" marks5"> Marks for subject 5</label>
+            <input type="number" id="marks5" min="0" max="100" required>
+
+            <button type="button" onclick="calculateGrade()">Calculate Grade</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
